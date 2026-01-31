@@ -1,0 +1,17 @@
+{
+  "name": "register-8004",
+  "version": "1.0.0",
+  "description": "Register your AI agent on ERC-8004 (Ethereum Trustless Agents Registry)",
+  "type": "module",
+  "scripts": {
+    "register": "tsx register.ts",
+    "check": "tsx check.ts"
+  },
+  "dependencies": {
+    "viem": "^2.23.0"
+  },
+  "devDependencies": {
+    "tsx": "^4.19.0",
+    "typescript": "^5.7.0"
+  }
+}
